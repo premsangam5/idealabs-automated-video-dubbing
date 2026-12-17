@@ -1,0 +1,10 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+.env
+downloads/
+outputs/audio/
+outputs/final_dubbed.mp4
+outputs/combined_hindi.mp3
+outputs/translation_cache.json
